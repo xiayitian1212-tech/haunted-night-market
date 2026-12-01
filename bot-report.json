@@ -1,0 +1,86 @@
+{
+  "win": true,
+  "coins": 681,
+  "served": 115,
+  "angered": 0,
+  "fragments": 10,
+  "nights": [
+    {
+      "night": 1,
+      "goal": 130,
+      "income": 337,
+      "cleared": true,
+      "served": 15,
+      "angered": 0,
+      "fragments": 9,
+      "spawns": 15,
+      "walkouts": 0
+    },
+    {
+      "night": 2,
+      "goal": 170,
+      "income": 299,
+      "cleared": true,
+      "served": 12,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 15,
+      "walkouts": 0
+    },
+    {
+      "night": 3,
+      "goal": 195,
+      "income": 421,
+      "cleared": true,
+      "served": 16,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 16,
+      "walkouts": 0
+    },
+    {
+      "night": 4,
+      "goal": 230,
+      "income": 358,
+      "cleared": true,
+      "served": 14,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 16,
+      "walkouts": 1
+    },
+    {
+      "night": 5,
+      "goal": 265,
+      "income": 427,
+      "cleared": true,
+      "served": 17,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 20,
+      "walkouts": 1
+    },
+    {
+      "night": 6,
+      "goal": 300,
+      "income": 447,
+      "cleared": true,
+      "served": 17,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 21,
+      "walkouts": 1
+    },
+    {
+      "night": 7,
+      "goal": 320,
+      "income": 612,
+      "cleared": true,
+      "served": 24,
+      "angered": 0,
+      "fragments": 10,
+      "spawns": 26,
+      "walkouts": 0
+    }
+  ]
+}
